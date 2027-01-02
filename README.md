@@ -1,5 +1,4 @@
 # Doomsday_jarvis
-# 🤖 Doomsday – Jarvis
 
 ### AI-Powered Voice Assistant
 
@@ -7,7 +6,7 @@ Doomsday – Jarvis is an AI-powered voice assistant designed to make human-comp
 
 The project aims to create an interactive and user-friendly assistant that simplifies task execution through voice-based communication.
 
-## ✨ Features
+## Features
 
 - **Button-Based Activation:** Activate the assistant whenever you need it by clicking the designated button.
 - **Voice Input:** Capture user commands through the microphone.
@@ -16,7 +15,7 @@ The project aims to create an interactive and user-friendly assistant that simpl
 - **Interactive Interface:** Simple and user-friendly interface for interacting with the assistant.
 - **Frontend and Backend Integration:** Connect the user interface with backend services for processing commands.
 
-## ⚙️ How It Works
+## How It Works
 
 1. The user opens the Doomsday – Jarvis application.
 2. The user clicks the activation button to start the assistant.
@@ -25,7 +24,7 @@ The project aims to create an interactive and user-friendly assistant that simpl
 5. The AI system interprets the command.
 6. The assistant performs the requested action and provides an appropriate response.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 The project consists of two major components:
 
@@ -34,7 +33,7 @@ The project consists of two major components:
 
 *Add the exact programming languages, frameworks, databases and AI APIs used in your implementation here.*
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Doomsday-Jarvis/
@@ -48,7 +47,7 @@ Doomsday-Jarvis/
 └── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -84,11 +83,11 @@ Navigate to the backend directory, install the required dependencies and start t
 
 Open the frontend in your browser, allow microphone access and click the assistant activation button to interact with Jarvis.
 
-## 🎯 Project Objective
+## Project Objective
 
 The main objective of Doomsday – Jarvis is to develop an AI-powered assistant that enables users to interact with technology using natural voice commands. It focuses on providing a convenient and interactive way to request actions without depending entirely on traditional keyboard-based interaction.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Support for a wider range of voice commands.
 - Improved natural language understanding.
@@ -97,7 +96,7 @@ The main objective of Doomsday – Jarvis is to develop an AI-powered assistant 
 - Improved command recognition and processing.
 - Personalized user experiences.
 
-## 👩‍💻 Project Status
+## Project Status
 
 Currently under development.
 
